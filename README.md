@@ -30,22 +30,11 @@
 
 ---
 
-## 📂 מבנה התיקיות בפרויקט
-```text
-├── middleware/    # הגנה על נתיבים ואימות טוקנים
-├── models/        # מודלים של Mongoose (User, Product, Cart, Order)
-├── routes/        # נתיבי ה-API (Endpoints)
-├── schemas/       # לוגיקת ולידציה עם Joi
-├── .env           # משתני סביבה (כתובת ה-DB ומפתח סודי)
-└── server.js      # נקודת הכניסה הראשית לשרת
-
----
 ## הוראות הרצה של הפרויקט במחשב האישי
 
 .1 **שיבוט הפרויקט (clone)**
 *** :פתחו טרמינל בתיקייה הרצויה והריצו את הפקודה
-git clone [https://github.com/MatanAbed/Final-Project-Ecommerce-Backend.git](https://github.com/MatanAbed/Final-Project-Ecommerce-Backend.git)
-
+git clone [https://github.com/MatanAbed/Final-Project-Ecommerce-Backend.git]
 
 .2 **התקנת ספריות (Dependencies)**
 *** היכנסו לתיקיית הפרויקט בטרמינל והריצו את הפקודה הבאה:
@@ -61,6 +50,21 @@ npm install
 .4 **הרצת שרת**
 *** להפעלת השרת, הריצו בטרמינל:
 node server.js
+
+
+---
+
+## 📂 מבנה התיקיות בפרויקט
+```text
+├── middleware/    # הגנה על נתיבים ואימות טוקנים
+├── models/        # מודלים של Mongoose (User, Product, Cart, Order)
+├── routes/        # נתיבי ה-API (Endpoints)
+├── schemas/       # לוגיקת ולידציה עם Joi
+├── .env           # משתני סביבה (כתובת ה-DB ומפתח סודי)
+└── server.js      # נקודת הכניסה הראשית לשרת
+
+
+
 
 
 
