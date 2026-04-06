@@ -33,12 +33,12 @@
 ## הוראות הרצה של הפרויקט במחשב האישי
 
 .1 **שיבוט הפרויקט (clone)**
-*** :פתחו טרמינל בתיקייה הרצויה והריצו את הפקודה
-git clone [https://github.com/MatanAbed/Final-Project-Ecommerce-Backend.git]
+***:פתחו טרמינל בתיקייה הרצויה והריצו את הפקודה***
+* git clone [https://github.com/MatanAbed/Final-Project-Ecommerce-Backend.git]
 
 .2 **התקנת ספריות (Dependencies)**
-*** היכנסו לתיקיית הפרויקט בטרמינל והריצו את הפקודה הבאה:
-npm install
+***היכנסו לתיקיית הפרויקט בטרמינל והריצו את הפקודה הבאה:***
+* npm install
 
 .3 **הגדרת משתני סביבה (Environment Variables)**
 ***קובץ ה-.env צורף לפרויקט בתוך ה-GitHub לצורך בדיקה. ודאו שהמפתחות הבאים קיימים בו:***
@@ -48,8 +48,8 @@ npm install
 * **PORT** - הפורט עליו ירוץ השרת (לדוגמה: 3000)
 
 .4 **הרצת שרת**
-*** להפעלת השרת, הריצו בטרמינל:
-node server.js
+***להפעלת השרת, הריצו בטרמינל:***
+* node server.js
 
 
 ---
